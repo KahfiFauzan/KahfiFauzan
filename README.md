@@ -1,109 +1,104 @@
-<div align="center">
+<h1 align="center">Kahfi Fauzan Habibi</h1>
 
-<img src="https://raw.githubusercontent.com/KahfiFauzan/KahfiFauzan/main/assets/navy-header-careers.svg" alt="Kahfi Fauzan Habibi — IT Business Analysis and Software Development" width="100%" />
+<p align="center">
+  <strong>IT Business Analyst · Software Developer · Software Engineering Enthusiast</strong>
+</p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KahfiFauzan/KahfiFauzan/main/assets/anime-developer-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/KahfiFauzan/KahfiFauzan/main/assets/anime-developer-light.svg" />
-  <img src="https://raw.githubusercontent.com/KahfiFauzan/KahfiFauzan/main/assets/anime-developer-dark.svg" width="100%" alt="Animated developer illustration" />
-</picture>
+<p align="center">
+  Information Systems Graduate · Telkom University, 2026<br />
+  GPA 3.61/4.00 · BNSP Certified in Enterprise Architecture
+</p>
 
-<br/>
+<p align="center">
+  <a href="https://kahfifauzan.github.io/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-163B65?style=for-the-badge&amp;logo=githubpages&amp;logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/kahfifauzanh/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-163B65?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" /></a>
+  <a href="mailto:fauzankahfi28@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-163B65?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" /></a>
+</p>
 
-**Information Systems Graduate · Telkom University, 2026**  
-**GPA 3.61 / 4.00 · BNSP Certified in Enterprise Architecture**
-
-Interested in **IT Business Analysis**, **Software Development**, and **Software Engineering** — connecting business needs with practical technology solutions.
-
-[![Explore Projects](https://img.shields.io/badge/EXPLORE_PROJECTS-143B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/KahfiFauzan?tab=repositories)
-[![Contact](https://img.shields.io/badge/CONTACT_ME-1D4F8C?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fauzankahfi28@gmail.com)
-
-</div>
+<p align="center"><strong>Open to entry-level roles and internships in IT and software development.</strong></p>
 
 ---
 
-### About Me & Career Direction
+## About me
 
-I'm an **Information Systems graduate** passionate about **IT Business Analysis**, **Software Development**, and **Software Engineering**. My GitHub projects reflect hands-on exploration of backend microservices, Telegram automation, web applications, and mobile development. I enjoy translating business problems into clear requirements and building practical software solutions.
+I am an Information Systems graduate with an interest in the intersection of business and technology. I enjoy understanding business processes, translating requirements into system designs, and building web and mobile applications that solve practical problems.
 
-- **Career interests:** IT Business Analyst · Software Developer · Software Engineer
-- **Technical interests:** Backend Development · Web Development · API Integration · Mobile Applications
-- **Additional interests:** Enterprise Architecture · Business Process Improvement · Flutter
+My work includes enterprise architecture, application integration, business process analysis, workflow automation, and software development.
 
-### Technical Toolkit
+## Featured projects
 
-
-
-
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-143B6B?style=flat-square&logo=python&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-143B6B?style=flat-square&logo=flask&logoColor=white)
-![GraphQL](https://img.shields.io/badge/GraphQL-143B6B?style=flat-square&logo=graphql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-143B6B?style=flat-square&logo=docker&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-143B6B?style=flat-square&logo=javascript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-143B6B?style=flat-square&logo=nodedotjs&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-143B6B?style=flat-square&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-143B6B?style=flat-square&logo=laravel&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-143B6B?style=flat-square&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-143B6B?style=flat-square&logo=dart&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-143B6B?style=flat-square&logo=sqlite&logoColor=white)
-![Git](https://img.shields.io/badge/Git-143B6B?style=flat-square&logo=git&logoColor=white)
-
-</div>
-
-### Selected Projects
-
-| Project | Overview | Stack |
+| Project | What I'm building | Explore |
 | :--- | :--- | :--- |
-| **[TicketMaster — Project IAE](https://github.com/KahfiFauzan/Project-IAE)** | Transportation ticket management with separate booking, ticket, payment, route and vehicle services, connected through a GraphQL gateway. | Python · Flask · GraphQL · Docker |
-| **[BotKML](https://github.com/KahfiFauzan/BotKML)** | Telegram bot to collect infrastructure mapping points and generate map images and KML output. | Node.js · Telegram Bot API |
-| **[ListNote](https://github.com/KahfiFauzan/ListNote)** | A notes/list application developed as a Flutter learning project. | Flutter · Dart |
+| **LembaraSmart** | Library management with book inventory, role-based dashboards, and circulation workflows. React, TypeScript, Cloudflare Workers & D1. **In development.** | [Source code](https://github.com/KahfiFauzan/Initial-LembaraSmart-source) |
+| **Mini ERP** | Multi-warehouse distribution, purchasing, sales, stock ledger, invoicing, and basic accounting. React, TypeScript, Express & PostgreSQL. **Local MVP.** | [Source code](https://github.com/KahfiFauzan/minierpGudang) · [Interactive demo](https://kahfifauzan.github.io/mini-erp-demo.html) |
+| **MoneyFlow** | Personal finance tracking and financial records for mobile devices, built with Flutter & Firebase. **Android release available; ongoing development.** | [Source code](https://github.com/KahfiFauzan/MoneyFlow) · [Android releases](https://github.com/KahfiFauzan/MoneyFlow/releases) |
+| **ListNote** | Notes, task management, categories, and cloud synchronization. Flutter, Dart & Firebase. **In development.** | [Source code](https://github.com/KahfiFauzan/ListNote) · [Figma design](https://www.figma.com/design/dSy40mtFNZy8ECXsa17n3A/LISTNOTE?node-id=4-73) |
+
+The Mini ERP browser demo uses sample data and is separate from the full local application. See each repository for its current implementation and setup instructions.
+
+## Academic & internship projects
+
+| Project | Context | Focus |
+| :--- | :--- | :--- |
+| [**SIAKANG**](https://kahfifauzan.github.io/#work) | Undergraduate thesis, 2026 | Enterprise architecture design using TOGAF ADM 10 for flood preparedness. |
+| [**Fallout & Pelurusan**](https://github.com/KahfiFauzan/KP-Telkom2025) | Internship project, 2025 | Laravel reporting workflows and Telegram integration. |
+| [**Bot KML**](https://github.com/KahfiFauzan/BotKML) | Internship prototype, 2025 | Telegram automation for infrastructure asset mapping, KML and CSV reports. |
+| [**Village Letter Monitoring**](https://github.com/KahfiFauzan/monitoringsurat) | Capstone project | Village administration processes and monitoring dashboard. |
+| [**TicketMaster**](https://github.com/KahfiFauzan/Project-IAE) | Enterprise Application Integration coursework | Flask REST services and GraphQL gateway; route service integration tested locally. |
+| [**DALANG**](https://github.com/KahfiFauzan/DALANG_TIM_343_SI4610) | Team coursework | Laravel marketplace for recycled and reusable products. |
+
+[Explore all case studies in my portfolio](https://kahfifauzan.github.io/#work) · [Browse all repositories](https://github.com/KahfiFauzan?tab=repositories)
+
+## Technical toolkit
+
+| Area | Technologies & practices |
+| :--- | :--- |
+| Business analysis & architecture | Requirements analysis, business process modeling, TOGAF ADM, system design |
+| Web development | TypeScript, JavaScript, React, Vite, HTML, CSS |
+| Backend & integration | Node.js, Express, PHP, Laravel, Python, Flask, REST API, GraphQL |
+| Mobile development | Flutter, Dart, Firebase |
+| Databases & infrastructure | PostgreSQL, MySQL, SQLite, Cloudflare D1, Cloudflare Workers, Docker |
+| Design & development tools | Figma, Git, GitHub, GitHub Actions, VS Code |
+
+## GitHub activity
 
 <div align="center">
-
-[**See all repositories**](https://github.com/KahfiFauzan?tab=repositories)
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KahfiFauzan/KahfiFauzan/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/KahfiFauzan/KahfiFauzan/output/github-snake.svg" />
+    <img alt="Animated GitHub contribution graph" src="https://raw.githubusercontent.com/KahfiFauzan/KahfiFauzan/output/github-snake.svg" width="100%" />
+  </picture>
 </div>
 
-### GitHub Statistics
+<details>
+<summary>GitHub statistics and developer illustration</summary>
+
+<br />
 
 <div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=KahfiFauzan&amp;show_icons=true&amp;bg_color=0F2747&amp;title_color=9DCBFF&amp;text_color=EAF4FF&amp;icon_color=5FA8FF&amp;border_color=285480" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=KahfiFauzan&amp;show_icons=true&amp;bg_color=EAF4FF&amp;title_color=143B6B&amp;text_color=214261&amp;icon_color=1D4F8C&amp;border_color=C2D9F2" />
-  <img height="170" alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=KahfiFauzan&amp;show_icons=true&amp;bg_color=0F2747&amp;title_color=9DCBFF&amp;text_color=EAF4FF&amp;icon_color=5FA8FF&amp;border_color=285480" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=KahfiFauzan&amp;layout=compact&amp;bg_color=0F2747&amp;title_color=9DCBFF&amp;text_color=EAF4FF&amp;border_color=285480" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=KahfiFauzan&amp;layout=compact&amp;bg_color=EAF4FF&amp;title_color=143B6B&amp;text_color=214261&amp;border_color=C2D9F2" />
-  <img height="170" alt="Most Used Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KahfiFauzan&amp;layout=compact&amp;bg_color=0F2747&amp;title_color=9DCBFF&amp;text_color=EAF4FF&amp;border_color=285480" />
-</picture>
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=KahfiFauzan&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true" />
+    <img height="155" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=KahfiFauzan&amp;show_icons=true&amp;hide_border=true" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=KahfiFauzan&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true" />
+    <img height="155" alt="Most used repository languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KahfiFauzan&amp;layout=compact&amp;hide_border=true" />
+  </picture>
+  <br />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KahfiFauzan/KahfiFauzan/main/assets/anime-developer-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/KahfiFauzan/KahfiFauzan/main/assets/anime-developer-light.svg" />
+    <img alt="Animated developer illustration" src="https://raw.githubusercontent.com/KahfiFauzan/KahfiFauzan/main/assets/anime-developer-light.svg" width="540" />
+  </picture>
 </div>
 
-### Contribution Snake
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KahfiFauzan/KahfiFauzan/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/KahfiFauzan/KahfiFauzan/output/github-snake.svg" />
-  <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/KahfiFauzan/KahfiFauzan/output/github-snake.svg" width="100%" />
-</picture>
-
-</div>
+</details>
 
 ---
 
-<div align="center">
-
-**Interested in opportunities in IT Business Analysis, Software Development, and Software Engineering.**
-
-[**Email me**](mailto:fauzankahfi28@gmail.com) · [**GitHub Projects**](https://github.com/KahfiFauzan?tab=repositories)
-
-<img src="https://raw.githubusercontent.com/KahfiFauzan/KahfiFauzan/main/assets/navy-footer.svg" width="100%" alt="Navy footer" />
-
-</div>
+<p align="center">
+  <strong>Let's connect.</strong><br />
+  <a href="https://kahfifauzan.github.io/">Portfolio & CV</a> ·
+  <a href="https://www.linkedin.com/in/kahfifauzanh/">LinkedIn</a> ·
+  <a href="mailto:fauzankahfi28@gmail.com">Email</a>
+</p>
