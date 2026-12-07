@@ -5,8 +5,8 @@
 </p>
 
 <p align="center">
-  Information Systems Graduate · Telkom University, 2026<br />
-  GPA 3.61/4.00 · BNSP Certified in Enterprise Architecture
+  Fresh Graduate in Information Systems from <strong>Telkom University</strong> (2026)<br />
+  GPA 3.61/4.00 · <strong>BNSP Certified in Enterprise Architecture</strong>
 </p>
 
 <p align="center">
@@ -15,15 +15,23 @@
   <a href="mailto:fauzankahfi28@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-163B65?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" /></a>
 </p>
 
-<p align="center"><strong>Open to entry-level roles and internships in IT and software development.</strong></p>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KahfiFauzan/KahfiFauzan/main/assets/anime-developer-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/KahfiFauzan/KahfiFauzan/main/assets/anime-developer-light.svg" />
+    <img alt="Animated developer illustration" src="https://raw.githubusercontent.com/KahfiFauzan/KahfiFauzan/main/assets/anime-developer-light.svg" width="620" />
+  </picture>
+</div>
+
+<p align="center"><strong>Open to entry-level roles and internships in IT, Business Analysis, and Software Development.</strong></p>
 
 ---
 
 ## About me
 
-I am an Information Systems graduate with an interest in the intersection of business and technology. I enjoy understanding business processes, translating requirements into system designs, and building web and mobile applications that solve practical problems.
+I graduated from **Telkom University** in 2026 with a degree in **Information Systems** and a GPA of 3.61/4.00. I hold a **BNSP certification in Enterprise Architecture** and am interested in IT business analysis, software development, and application integration.
 
-My work includes enterprise architecture, application integration, business process analysis, workflow automation, and software development.
+I enjoy analyzing business processes, translating requirements into system designs, and building web and mobile applications that address practical needs.
 
 ## Featured projects
 
@@ -71,7 +79,7 @@ The Mini ERP browser demo uses sample data and is separate from the full local a
 </div>
 
 <details>
-<summary>GitHub statistics and developer illustration</summary>
+<summary>GitHub statistics</summary>
 
 <br />
 
@@ -84,12 +92,7 @@ The Mini ERP browser demo uses sample data and is separate from the full local a
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=KahfiFauzan&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true" />
     <img height="155" alt="Most used repository languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KahfiFauzan&amp;layout=compact&amp;hide_border=true" />
   </picture>
-  <br />
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KahfiFauzan/KahfiFauzan/main/assets/anime-developer-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/KahfiFauzan/KahfiFauzan/main/assets/anime-developer-light.svg" />
-    <img alt="Animated developer illustration" src="https://raw.githubusercontent.com/KahfiFauzan/KahfiFauzan/main/assets/anime-developer-light.svg" width="540" />
-  </picture>
+
 </div>
 
 </details>
