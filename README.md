@@ -25,13 +25,23 @@
 
 <p align="center"><strong>Open to entry-level roles and internships in IT, Business Analysis, and Software Development.</strong></p>
 
----
+<div align="center">
+  <img src="https://raw.githubusercontent.com/KahfiFauzan/KahfiFauzan/main/assets/navy-motion-divider.svg" alt="" width="760" />
+</div>
 
 ## About me
 
 I graduated from **Telkom University** in 2026 with a degree in **Information Systems** and a GPA of 3.61/4.00. I hold a **BNSP certification in Enterprise Architecture** and am interested in IT business analysis, software development, and application integration.
 
 I enjoy analyzing business processes, translating requirements into system designs, and building web and mobile applications that address practical needs.
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KahfiFauzan/KahfiFauzan/main/assets/project-flow-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/KahfiFauzan/KahfiFauzan/main/assets/project-flow-light.svg" />
+    <img src="https://raw.githubusercontent.com/KahfiFauzan/KahfiFauzan/main/assets/project-flow-light.svg" alt="Project workflow: Analyze business requirements, design system architecture, develop web and mobile apps, and validate through testing and iteration." width="100%" />
+  </picture>
+</div>
 
 ## Featured projects
 
